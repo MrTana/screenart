@@ -1,87 +1,87 @@
 {
- "at": "2026-12-02 00:23 UTC",
+ "at": "2026-12-03 05:37 UTC",
  "ok": 20,
  "total": 20,
  "results": {
   "The Met": {
    "ok": true,
    "n": 20,
-   "sample": "Pulpit in Saint Mark's, Venice",
-   "ms": 1376
+   "sample": "Winter Landscape",
+   "ms": 1387
   },
   "Art Institute of Chicago": {
    "ok": true,
-   "n": 9,
+   "n": 24,
    "err": "imagen no comprobable desde GitHub (protección contra robots)",
-   "sample": "York Harbor, Coast of Maine",
-   "ms": 358
+   "sample": "Landscape",
+   "ms": 733
   },
   "Cleveland Museum of Art": {
    "ok": true,
    "n": 24,
-   "sample": "A Genoese Lady with Her Child",
-   "ms": 1353
+   "sample": "Leisure Enough to Spare",
+   "ms": 1371
   },
   "Rijksmuseum": {
    "ok": true,
    "n": 8,
-   "sample": "Portret van de zen priester-schilder Wu-Chun Fan.",
-   "ms": 3119
+   "sample": "Landscape with Fishermen and Farmers Extracting Peat in a Ma",
+   "ms": 3442
   },
   "Victoria and Albert": {
    "ok": true,
    "n": 24,
-   "sample": "Bagala",
-   "ms": 1323
+   "sample": "Page",
+   "ms": 1719
   },
   "SMK": {
    "ok": true,
-   "n": 7,
-   "sample": "Siddende kvinde og barn",
-   "ms": 7052
+   "n": 15,
+   "sample": "Udkast til freskerne i Viborg Domkirke. Søndre korsarms-hvæl",
+   "ms": 1669
   },
   "Minneapolis": {
    "ok": true,
-   "n": 15,
-   "sample": "Isolated Village in Autumn Mountains",
-   "ms": 1654
+   "n": 4,
+   "sample": "Portrait of Woman, called Lucy Percy, Countess of Carlisle",
+   "ms": 999
   },
   "Smithsonian": {
    "ok": true,
    "n": 24,
-   "sample": "Anemones",
-   "ms": 1559
+   "sample": "Dance of the Chiefs, Mouth of the Teton River",
+   "ms": 1656
   },
   "Europeana": {
    "ok": true,
    "n": 24,
-   "sample": "Painting",
-   "ms": 1283
+   "sample": "Målning",
+   "ms": 1810
   },
   "Wikidata (museo)": {
    "ok": true,
    "n": 2,
-   "sample": "Katherina",
-   "ms": 3112,
+   "sample": "Venus and Amore",
+   "ms": 531,
    "timing": {
     "app": {
-     "ms": 13,
+     "ms": 57,
      "status": 200,
      "n": "844"
     },
     "conPista": {
-     "ms": 324,
+     "ms": 175,
      "status": 200,
      "n": "844"
     },
     "selApp": {
-     "ms": 65005,
+     "ms": 65016,
      "status": 504,
      "rows": 0,
      "head": "upstream request timeout"
     },
     "selSub": {
-     "ms": 285,
+     "ms": 565,
      "status": 200,
      "rows": 3
     }
@@ -89,63 +89,63 @@
   },
   "Wikidata (general)": {
    "ok": true,
-   "n": 49,
-   "sample": "Snow in Argenteuil",
-   "ms": 1438
+   "n": 48,
+   "sample": "Water Lilies (Nymphéas)",
+   "ms": 395
   },
   "Commons": {
    "ok": true,
-   "n": 35,
-   "sample": "The Hireling Shepherd",
-   "ms": 3901
+   "n": 34,
+   "sample": "Women of Eger",
+   "ms": 3937
   },
   "Google Art Project": {
    "ok": true,
    "n": 39,
-   "sample": "Marine Landscape with Fishermen",
-   "ms": 2562
+   "sample": "Saint George and the Dragon (in suit of armor, with tunic [d",
+   "ms": 1600
   },
   "Wikipedia": {
    "ok": true,
-   "n": 9,
-   "sample": "Oil painting",
-   "ms": 414
+   "n": 22,
+   "sample": "En plein air",
+   "ms": 540
   },
   "WikiArt": {
    "ok": true,
    "n": 60,
-   "sample": "Bouquet of Flowers",
-   "ms": 1592
+   "sample": "Portrait of Claude Antoine Charles Favre",
+   "ms": 1663
   },
   "MoMA (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "The Sea (Marine)",
-   "ms": 412
+   "sample": "Keeper",
+   "ms": 424
   },
   "NGA (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "Green Plums",
-   "ms": 344
+   "sample": "A City of Fantasy",
+   "ms": 908
   },
   "Tate (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "Triptych",
-   "ms": 912
+   "sample": "Pastoral",
+   "ms": 1218
   },
   "Louvre (lista precargada)": {
    "ok": true,
    "n": 40,
-   "sample": "Homme en costume polonais, une pipe à la main",
-   "ms": 286
+   "sample": "Lac et Montagnes",
+   "ms": 336
   },
   "Prado (lista precargada)": {
    "ok": true,
    "n": 40,
-   "sample": "Moisés salvado de las aguas",
-   "ms": 220
+   "sample": "Jesús arroja a los mercaderes del Templo",
+   "ms": 285
   }
  },
  "photo": {
@@ -162,8 +162,8 @@
      12
     ]
    },
-   "firstMs": 294,
-   "ms": 2282,
+   "firstMs": 432,
+   "ms": 4387,
    "top": [
     "Virgen de la leche · Luis de Morales · wiki",
     "Ecce Homo · Luis de Morales · wiki",
@@ -184,8 +184,8 @@
      12
     ]
    },
-   "firstMs": 752,
-   "ms": 19931,
+   "firstMs": 767,
+   "ms": 2208,
    "top": [
     "Virgin with the Little Bird · Luis de Morales · wiki",
     "Madonna and Child · Luis de Morales · wiki",
@@ -206,13 +206,13 @@
      12
     ]
    },
-   "firstMs": 335,
-   "ms": 3693,
+   "firstMs": 291,
+   "ms": 3253,
    "top": [
     "La noche estrellada · Vincent van Gogh · wiki",
-    "The Starry Night · Vincent van Gogh · wiki",
     "Noche estrellada sobre el rodano · Vincent van Gogh · wiki",
-    "El café de noche · Vincent van Gogh · wiki"
+    "The Starry Night · Vincent van Gogh · wiki",
+    "Casa blanca por la noche · Vincent van Gogh · wiki"
    ]
   },
   "Cazadores en la nieve": {
@@ -228,8 +228,8 @@
      12
     ]
    },
-   "firstMs": 745,
-   "ms": 3516,
+   "firstMs": 626,
+   "ms": 3376,
    "top": [
     "Los cazadores en la nieve · Pieter Brueghel el Viejo · wiki",
     "Adoración de los Magos en la nieve · Pieter Brueghel el Viejo · wiki",
@@ -250,13 +250,13 @@
      12
     ]
    },
-   "firstMs": 246,
-   "ms": 3829,
+   "firstMs": 242,
+   "ms": 3547,
    "top": [
     "The School of Athens · Rafael Sanzio · wiki",
     "La escuela de Atenas · Rafael Sanzio · wiki",
-    "School of Athens · Rafael Sanzio · wiki",
-    "The School of Athens · Rafael Sanzio · wiki"
+    "Cartoon of The School of Athens · Rafael Sanzio · wiki",
+    "School of Athens · Rafael Sanzio · wiki"
    ]
   },
   "El jardín de las delicias": {
@@ -272,8 +272,8 @@
      12
     ]
    },
-   "firstMs": 379,
-   "ms": 2299,
+   "firstMs": 470,
+   "ms": 1260,
    "top": [
     "El jardín de las Delicias · Jerónimo Bosch · wiki",
     "The Garden of Earthly Delights · Jerónimo Bosch · wiki",
@@ -282,25 +282,16 @@
    ]
   },
   "La ronda de noche": {
-   "n": 20,
+   "n": 5,
    "exact": 0,
-   "artist": {
-    "who": "Rembrandt",
-    "qid": "Q5598",
-    "match": 8,
-    "other": 8,
-    "q": [
-     11,
-     12
-    ]
-   },
-   "firstMs": 344,
-   "ms": 3323,
+   "artist": "HTTP 429",
+   "firstMs": 262,
+   "ms": 3050,
    "top": [
-    "La ronda de noche · Rembrandt · wiki",
-    "The Night Watch · Rembrandt · wiki",
-    "The Adoration of the Shepherds: a Night Piece · Rembrandt · wiki",
-    "The Star of the Kings: a Night Piece · Rembrandt · wiki"
+    "The Night Watch · Rembrandt · wpen",
+    "The Night Watch Militia Company of District II under the Command of Captain Frans Banninck",
+    "The Company of Frans Banning Cocq and Willem van Ruytenburch, known as the ‘Night Watch’, ",
+    "The Nightwatch · Rembrandt · wikiart"
    ]
   },
   "Venus de Urbino": {
@@ -316,33 +307,57 @@
      12
     ]
    },
-   "firstMs": 306,
-   "ms": 3727,
+   "firstMs": 309,
+   "ms": 3422,
    "top": [
     "Venus de Urbino · Tiziano · wiki",
-    "Venus dormida · Giorgione · wiki",
-    "Venus y Adonis · Tiziano · wiki",
-    "Portrait of Guidobaldo II della Rovere, Duke of Urbino (1514–1574), and his son, Francesco"
+    "Portrait of Guidobaldo II della Rovere, Duke of Urbino (1514–1574), and his son, Francesco",
+    "Venus with a Mirror · Tiziano · wiki",
+    "Venus with the Organ Player · Tiziano · wiki"
    ]
   },
   "La joven de la perla": {
-   "n": 1,
+   "n": 17,
    "exact": 0,
-   "artist": "HTTP 429",
-   "firstMs": 996,
-   "ms": 2415,
+   "artist": {
+    "who": "Johannes Vermeer",
+    "qid": "Q41264",
+    "match": 5,
+    "other": 8,
+    "q": [
+     8,
+     12
+    ]
+   },
+   "firstMs": 354,
+   "ms": 2218,
    "top": [
-    "The Girl with a Pearl Earring · Johannes Vermeer · wikiart"
+    "La joven de la perla · Johannes Vermeer · wiki",
+    "La muchacha del collar de perlas · Johannes Vermeer · wiki",
+    "Retrato de una mujer joven · Johannes Vermeer · wiki",
+    "La tasadora de perlas · Johannes Vermeer · wiki"
    ]
   },
   "Las meninas": {
-   "n": 1,
+   "n": 14,
    "exact": 0,
-   "artist": "HTTP 429",
-   "firstMs": 183,
-   "ms": 3692,
+   "artist": {
+    "who": "Diego Velázquez",
+    "qid": "Q297",
+    "match": 1,
+    "other": 8,
+    "q": [
+     6,
+     12
+    ]
+   },
+   "firstMs": 271,
+   "ms": 3459,
    "top": [
-    "Las Meninas · Diego Velazquez · wikiart"
+    "Las Meninas · Diego Velázquez · wiki",
+    "Las Meninas (detail) · Diego Velázquez · commons",
+    "Las Meninas (The Maids of Honor) · Diego Velázquez · commons",
+    "Las Meninas (1656), by Velazquez · Diego Velázquez · commons"
    ]
   },
   "Campo de trigo con cipreses": {
@@ -358,13 +373,13 @@
      12
     ]
    },
-   "firstMs": 363,
-   "ms": 1670,
+   "firstMs": 314,
+   "ms": 1310,
    "top": [
+    "Campo de trigo con cipreses · Vincent van Gogh · wiki",
     "Trigal verde con ciprés · Vincent van Gogh · wiki",
-    "Campo de trigo con cipreses · Vincent van Gogh · wiki",
-    "Campo de trigo con cipreses · Vincent van Gogh · wiki",
-    "A Wheatfield, with Cypresses · Vincent van Gogh · wiki"
+    "Wheatfield with Cypresses · Vincent van Gogh · wiki",
+    "Campo de trigo con cipreses · Vincent van Gogh · wiki"
    ]
   },
   "La Piedad": {
@@ -380,13 +395,13 @@
      12
     ]
    },
-   "firstMs": 270,
-   "ms": 4235,
+   "firstMs": 294,
+   "ms": 3899,
    "top": [
-    "Pietà (the \"Christ of Caprarola\") · Annibale Carracci · wiki",
-    "Pieta (the \"Christ of Caprarola\") · Annibale Carracci · wiki",
     "Pietà · Annibale Carracci · wiki",
-    "Portable Altarpiece with Pietà and Saints · Annibale Carracci · wiki"
+    "Pietà · Annibale Carracci · wiki",
+    "Portable Altarpiece with Pietà and Saints · Annibale Carracci · wiki",
+    "Pietà (the \"Christ of Caprarola\") · Annibale Carracci · wiki"
    ]
   },
   "El caminante sobre el mar de nubes": {
@@ -402,13 +417,13 @@
      12
     ]
    },
-   "firstMs": 313,
-   "ms": 3746,
+   "firstMs": 281,
+   "ms": 1061,
    "top": [
     "El caminante sobre el mar de nubes · Caspar David Friedrich · wiki",
     "Wanderer Above the Sea of Fog · Caspar David Friedrich · wpen",
     "The Wanderer Above the Sea of Fog · Caspar David Friedrich · wikiart",
-    "Two men by the sea · Caspar David Friedrich · wiki"
+    "Doorway in Meissen · Caspar David Friedrich · wiki"
    ]
   }
  }
