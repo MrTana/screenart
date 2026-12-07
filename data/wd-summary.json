@@ -1,33 +1,33 @@
 {
- "at": "2026-11-30",
+ "at": "2026-12-07",
  "museums": {
   "louvre": {
-   "painting": 4888,
+   "painting": 4890,
    "drawing": 190,
    "print": 10,
    "q": "Q19675",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "orsay": {
    "painting": 1818,
    "drawing": 44,
    "print": 2,
    "q": "Q23402",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "prado": {
    "painting": 3979,
    "drawing": 9,
    "print": 0,
    "q": "Q160112",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "versailles": {
-   "painting": 1260,
+   "painting": 1261,
    "drawing": 4,
    "print": 1,
    "q": "Q2946",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "orangerie": {
    "error": "no encuentro el museo en Wikidata"
@@ -37,308 +37,308 @@
    "drawing": 4,
    "print": 0,
    "q": "Q1327886",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "petitpalais": {
    "painting": 1839,
    "drawing": 3,
    "print": 12,
    "q": "Q59546080",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "lyon": {
    "painting": 342,
    "drawing": 18,
    "print": 0,
    "q": "Q511",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "lille": {
    "painting": 628,
    "drawing": 14,
    "print": 0,
    "q": "Q2628596",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "rouen": {
    "painting": 209,
    "drawing": 0,
    "print": 0,
    "q": "Q3086934",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "fabre": {
    "painting": 519,
    "drawing": 6,
    "print": 0,
    "q": "Q1519002",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "jacquemart": {
    "painting": 42,
    "drawing": 0,
    "print": 0,
    "q": "Q1165526",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "conde": {
    "painting": 683,
    "drawing": 20,
    "print": 0,
    "q": "Q1236032",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "thyssen": {
    "painting": 612,
    "drawing": 10,
    "print": 0,
    "q": "Q176251",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "bilbao": {
    "painting": 113,
    "drawing": 0,
    "print": 0,
    "q": "Q127064",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "uffizi": {
    "painting": 798,
    "drawing": 40,
    "print": 0,
    "q": "Q51252",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "pitti": {
-   "painting": 224,
+   "painting": 225,
    "drawing": 0,
    "print": 0,
    "q": "Q866498",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "brera": {
-   "painting": 221,
+   "painting": 222,
    "drawing": 1,
    "print": 0,
    "q": "Q150066",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "borghese": {
    "painting": 146,
    "drawing": 0,
    "print": 0,
    "q": "Q841506",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "accademia": {
-   "painting": 359,
+   "painting": 360,
    "drawing": 19,
    "print": 0,
    "q": "Q338330",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "capodimonte": {
-   "painting": 253,
+   "painting": 255,
    "drawing": 1,
    "print": 0,
    "q": "Q290549",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "barberini": {
-   "painting": 155,
+   "painting": 156,
    "drawing": 0,
    "print": 0,
    "q": "Q2266081",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "carrara": {
    "painting": 102,
    "drawing": 0,
    "print": 0,
    "q": "Q338367",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "vaticanos": {
-   "painting": 169,
+   "painting": 170,
    "drawing": 0,
    "print": 0,
    "q": "Q182955",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "hermitage": {
-   "painting": 3454,
+   "painting": 3455,
    "drawing": 59,
    "print": 2,
    "q": "Q132783",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "rusomuseum": {
    "painting": 792,
    "drawing": 43,
    "print": 3,
    "q": "Q211043",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "tretyakov": {
-   "painting": 1013,
-   "drawing": 57,
+   "painting": 1014,
+   "drawing": 60,
    "print": 0,
    "q": "Q183334",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "pushkin": {
    "painting": 402,
    "drawing": 15,
    "print": 0,
    "q": "Q4872",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "nationalgallery": {
-   "painting": 3984,
+   "painting": 3985,
    "drawing": 4,
    "print": 0,
    "q": "Q180788",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "npglondon": {
-   "painting": 2450,
+   "painting": 2451,
    "drawing": 7,
    "print": 5,
    "q": "Q238587",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "courtauld": {
    "painting": 382,
    "drawing": 5,
    "print": 0,
    "q": "Q12110695",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "wallace": {
    "painting": 654,
    "drawing": 0,
    "print": 0,
    "q": "Q1327919",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "scotland": {
    "painting": 110,
    "drawing": 5,
    "print": 0,
    "q": "Q942713",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "irelandng": {
    "painting": 1844,
    "drawing": 0,
    "print": 0,
    "q": "Q2018379",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "vangogh": {
    "painting": 611,
    "drawing": 91,
    "print": 3,
    "q": "Q224124",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "mauritshuis": {
-   "painting": 905,
+   "painting": 908,
    "drawing": 0,
    "print": 0,
    "q": "Q221092",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "kroller": {
    "painting": 284,
    "drawing": 27,
    "print": 0,
    "q": "Q1051928",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "kmskb": {
    "painting": 904,
    "drawing": 20,
    "print": 7,
    "q": "Q377500",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "kunsthistorisches": {
    "painting": 3229,
    "drawing": 0,
    "print": 0,
    "q": "Q95569",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "belvedere": {
    "painting": 2729,
    "drawing": 2,
    "print": 0,
    "q": "Q303139",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "altepinakothek": {
    "painting": 155,
    "drawing": 0,
    "print": 0,
    "q": "Q154568",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "dresden": {
-   "painting": 102,
+   "painting": 103,
    "drawing": 0,
    "print": 0,
    "q": "Q1501219",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "gemaelde": {
    "painting": 2071,
    "drawing": 0,
    "print": 0,
    "q": "Q165631",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "altenational": {
    "painting": 703,
    "drawing": 0,
    "print": 0,
    "q": "Q162111",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "wallraf": {
    "painting": 782,
    "drawing": 4,
    "print": 2,
    "q": "Q700959",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "staedel": {
    "painting": 1074,
    "drawing": 24,
    "print": 20,
    "q": "Q163804",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "zurich": {
-   "painting": 1102,
+   "painting": 1104,
    "drawing": 3,
    "print": 1,
    "q": "Q685038",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "basel": {
    "painting": 451,
    "drawing": 26,
    "print": 8,
    "q": "Q194626",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "nationalmuseum": {
-   "painting": 1909,
-   "drawing": 6353,
+   "painting": 1911,
+   "drawing": 6354,
    "print": 3,
    "q": "Q842858",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "ateneum": {
    "error": "no encuentro el museo en Wikidata"
@@ -348,56 +348,56 @@
    "drawing": 10,
    "print": 2,
    "q": "Q840886",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "varsovia": {
    "painting": 6294,
-   "drawing": 747,
+   "drawing": 755,
    "print": 8,
    "q": "Q153306",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "mfa": {
    "painting": 2536,
    "drawing": 58,
    "print": 10,
    "q": "Q49133",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "frick": {
    "painting": 142,
    "drawing": 1,
    "print": 2,
    "q": "Q682827",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "barnes": {
    "painting": 509,
    "drawing": 10,
    "print": 0,
    "q": "Q808462",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "phillips": {
    "painting": 291,
    "drawing": 5,
    "print": 0,
    "q": "Q578485",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "gardner": {
    "painting": 338,
    "drawing": 4,
    "print": 0,
    "q": "Q49135",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "nelson": {
-   "painting": 163,
+   "painting": 164,
    "drawing": 5,
    "print": 3,
    "q": "Q1976985",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   },
   "neuegalerie": {
    "error": "no encuentro el museo en Wikidata"
@@ -407,7 +407,7 @@
    "drawing": 3,
    "print": 3,
    "q": "Q1362629",
-   "at": "2026-11-30"
+   "at": "2026-12-07"
   }
  }
 }
