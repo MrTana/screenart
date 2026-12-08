@@ -1,157 +1,151 @@
 {
- "at": "2026-12-07 17:36 UTC",
- "ok": 18,
+ "at": "2026-12-08 17:13 UTC",
+ "ok": 20,
  "total": 20,
  "results": {
   "The Met": {
    "ok": true,
-   "n": 29,
-   "sample": "Landscape in the Moonlight",
-   "ms": 1029
+   "n": 27,
+   "sample": "Bouquet of Flowers in a Roemer",
+   "ms": 1673
   },
   "Art Institute of Chicago": {
    "ok": true,
    "n": 24,
    "err": "imagen no comprobable desde GitHub (protección contra robots)",
-   "sample": "Untitled (Dream of Venus) formerly Visions of Eternity",
-   "ms": 422
+   "sample": "Growing City",
+   "ms": 250
   },
   "Cleveland Museum of Art": {
    "ok": true,
    "n": 24,
-   "sample": "King Siddhartha and Queen Trishala Sit Alone to Discuss Her ",
-   "ms": 32297
+   "sample": "Winter Scene",
+   "ms": 894
   },
   "Rijksmuseum": {
    "ok": true,
    "n": 8,
-   "sample": "The Widow of a Painter",
-   "ms": 3085
+   "sample": "The Osjessluis near Kalverstraat in Amsterdam",
+   "ms": 3084
   },
   "Victoria and Albert": {
    "ok": true,
    "n": 24,
-   "sample": "A Cemetery",
-   "ms": 1534
+   "sample": "Krishna",
+   "ms": 1214
   },
   "SMK": {
    "ok": true,
-   "n": 10,
-   "sample": "Venus disarming Amor\" in a medallion surrounded by plants, f",
-   "ms": 1877
+   "n": 6,
+   "sample": "Fortuna",
+   "ms": 1407
   },
   "Minneapolis": {
-   "ok": false,
-   "n": 12,
-   "err": "HTTP 403 application/xml",
-   "sample": "Libation cup with base",
-   "ms": 570
+   "ok": true,
+   "n": 16,
+   "sample": "Roman Landscape with Cattle and Shepherds",
+   "ms": 555
   },
   "Smithsonian": {
    "ok": true,
    "n": 24,
-   "sample": "Full Moon, Limache, Chile",
-   "ms": 1483
+   "sample": "Somnolence",
+   "ms": 1380
   },
   "Europeana": {
    "ok": true,
    "n": 24,
-   "sample": "Målning",
-   "ms": 1779
+   "sample": "Painting",
+   "ms": 2005
   },
   "Wikidata (museo)": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTP 502",
-   "ms": 123,
+   "ok": true,
+   "n": 14,
+   "sample": "Supper at Emmaus",
+   "ms": 5421,
    "timing": {
     "app": {
-     "ms": 1565,
+     "ms": 12,
      "status": 200,
      "n": "844"
     },
     "conPista": {
-     "ms": 1693,
-     "status": 200,
-     "n": "844"
+     "ms": 14,
+     "status": 429,
+     "n": null
     },
     "selApp": {
-     "ms": 60032,
+     "ms": 60081,
      "status": 500,
      "rows": 0,
      "head": "SPARQL-QUERY: queryStr=SELECT ?item ?itemLabel ?creatorLabel ?collLabel ?clsLabel ?image ?inc WHERE { { VALUES ?coll { wd:Q51252 } } UNION { VALUES ?lbl { \"Uffi"
     },
     "selSub": {
-     "ms": 363,
+     "ms": 992,
      "status": 200,
      "rows": 3
     }
-   },
-   "diag": {
-    "simpleCountMs": 2669,
-    "status": 200,
-    "body": "{\n  \"head\" : {\n    \"vars\" : [ \"n\" ]\n  },\n  \"results\" : {\n    \"bindings\" : [ {\n      \"n\" : {\n        \"datatype\" : \"http://www.w3.org/2001/XMLSchema#integer\",\n        \"type\" : \"literal\",\n        \"value\""
    }
   },
   "Wikidata (general)": {
    "ok": true,
-   "n": 39,
-   "sample": "Snow at Sunset",
-   "ms": 4241
+   "n": 43,
+   "sample": "Un carro en la carretera nevada en Honfleur",
+   "ms": 5903
   },
   "Commons": {
    "ok": true,
-   "n": 32,
-   "sample": "Agnolo gaddi, madonna col bambino, san giovanni evangelista,",
-   "ms": 2696
+   "n": 36,
+   "sample": "Confluence de la Seine et de l'Oise",
+   "ms": 2382
   },
   "Google Art Project": {
    "ok": true,
-   "n": 39,
-   "sample": "The Porch of the Caryatids on the Erectheion",
-   "ms": 1504
+   "n": 40,
+   "sample": "Russian Hill Observatory",
+   "ms": 1193
   },
   "Wikipedia": {
    "ok": true,
    "n": 22,
-   "sample": "En plein air",
-   "ms": 560
+   "sample": "Impression, Sunrise",
+   "ms": 744
   },
   "WikiArt": {
    "ok": true,
    "n": 60,
-   "sample": "The Seine Below Rouen",
-   "ms": 1652
+   "sample": "Dame en toilette de Ville",
+   "ms": 1812
   },
   "MoMA (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "Upside Down Ada",
-   "ms": 751
+   "sample": "Plaque for Boîte mystère",
+   "ms": 535
   },
   "NGA (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "Midsummer Twilight",
-   "ms": 577
+   "sample": "Rendezvous in the Forest",
+   "ms": 583
   },
   "Tate (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "The Doctor",
-   "ms": 932
+   "sample": "Sisyphus",
+   "ms": 701
   },
   "Louvre (lista precargada)": {
    "ok": true,
    "n": 40,
-   "sample": "Fleurs dans un vase",
-   "ms": 466
+   "sample": "Le Départ pour la chasse",
+   "ms": 300
   },
   "Prado (lista precargada)": {
    "ok": true,
    "n": 40,
-   "sample": "La gallina ciega (boceto)",
-   "ms": 291
+   "sample": "El tres de mayo de 1808 en Madrid",
+   "ms": 577
   }
  },
  "photo": {
@@ -168,8 +162,8 @@
      12
     ]
    },
-   "firstMs": 478,
-   "ms": 10347,
+   "firstMs": 215,
+   "ms": 2441,
    "top": [
     "Virgen de la leche · Luis de Morales · wiki",
     "Ecce Homo · Luis de Morales · wiki",
@@ -190,8 +184,8 @@
      12
     ]
    },
-   "firstMs": 830,
-   "ms": 1510,
+   "firstMs": 605,
+   "ms": 11445,
    "top": [
     "Virgin with the Little Bird · Luis de Morales · wiki",
     "Madonna and Child · Luis de Morales · wiki",
@@ -212,12 +206,12 @@
      12
     ]
    },
-   "firstMs": 334,
-   "ms": 3266,
+   "firstMs": 242,
+   "ms": 8128,
    "top": [
     "La noche estrellada · Vincent van Gogh · wiki",
-    "Noche estrellada sobre el rodano · Vincent van Gogh · wiki",
     "The Starry Night · Vincent van Gogh · wiki",
+    "Noche estrellada sobre el rodano · Vincent van Gogh · wiki",
     "El café de noche · Vincent van Gogh · wiki"
    ]
   },
@@ -234,17 +228,17 @@
      12
     ]
    },
-   "firstMs": 677,
-   "ms": 5971,
+   "firstMs": 505,
+   "ms": 3564,
    "top": [
     "Los cazadores en la nieve · Pieter Brueghel el Viejo · wiki",
-    "Adoración de los Magos en la nieve · Pieter Brueghel el Viejo · wiki",
     "The Rabbit Hunters · Pieter Brueghel el Viejo · wiki",
+    "Adoración de los Magos en la nieve · Pieter Brueghel el Viejo · wiki",
     "Hunters in the Snow · Pieter Bruegel the Elder · commons"
    ]
   },
   "La escuela de Atenas": {
-   "n": 20,
+   "n": 18,
    "exact": 0,
    "artist": {
     "who": "Rafael Sanzio",
@@ -256,13 +250,13 @@
      12
     ]
    },
-   "firstMs": 327,
-   "ms": 3669,
+   "firstMs": 284,
+   "ms": 3657,
    "top": [
-    "La escuela de Atenas · Rafael Sanzio · wiki",
     "School of Athens · Rafael Sanzio · wiki",
     "The School of Athens · Rafael Sanzio · wiki",
-    "The School of Athens · Rafael Sanzio · wiki"
+    "The School of Athens · Rafael Sanzio · wiki",
+    "Cartoon of The School of Athens · Rafael Sanzio · wiki"
    ]
   },
   "El jardín de las delicias": {
@@ -278,12 +272,12 @@
      12
     ]
    },
-   "firstMs": 371,
-   "ms": 10911,
+   "firstMs": 382,
+   "ms": 14009,
    "top": [
-    "El jardín de las delicias · Jerónimo Bosch · wiki",
     "El jardín de las Delicias · Jerónimo Bosch · wiki",
     "The Garden of Earthly Delights · Jerónimo Bosch · wiki",
+    "El jardín de las delicias · Jerónimo Bosch · wiki",
     "The Garden of Earthly Delights by Bosch High Resolutioncrop · El Bosco · commons"
    ]
   },
@@ -300,8 +294,8 @@
      12
     ]
    },
-   "firstMs": 318,
-   "ms": 7532,
+   "firstMs": 191,
+   "ms": 3298,
    "top": [
     "La ronda de noche · Rembrandt · wiki",
     "The Night Watch · Rembrandt · wiki",
@@ -322,13 +316,13 @@
      12
     ]
    },
-   "firstMs": 351,
-   "ms": 13777,
+   "firstMs": 335,
+   "ms": 3642,
    "top": [
     "Venus de Urbino · Tiziano · wiki",
     "Venus with the Organ Player · Tiziano · wiki",
-    "Venus y Adonis. · Tiziano · wiki",
-    "Venus y Adonis · Tiziano · wiki"
+    "Venus with Cupid · Tiziano · wiki",
+    "Venus with Musician · Tiziano · wiki"
    ]
   },
   "La joven de la perla": {
@@ -344,8 +338,8 @@
      12
     ]
    },
-   "firstMs": 418,
-   "ms": 6546,
+   "firstMs": 389,
+   "ms": 1374,
    "top": [
     "La joven de la perla · Johannes Vermeer · wiki",
     "La muchacha del collar de perlas · Johannes Vermeer · wiki",
@@ -366,8 +360,8 @@
      12
     ]
    },
-   "firstMs": 300,
-   "ms": 6844,
+   "firstMs": 249,
+   "ms": 3838,
    "top": [
     "Las Meninas · Diego Velázquez · wiki",
     "Las Meninas (detail) · Diego Velázquez · commons",
@@ -376,25 +370,14 @@
    ]
   },
   "Campo de trigo con cipreses": {
-   "n": 18,
+   "n": 2,
    "exact": 0,
-   "artist": {
-    "who": "Vincent van Gogh",
-    "qid": "Q5582",
-    "match": 8,
-    "other": 8,
-    "q": [
-     103,
-     12
-    ]
-   },
-   "firstMs": 333,
-   "ms": 26575,
+   "artist": "HTTP 429",
+   "firstMs": 298,
+   "ms": 839,
    "top": [
-    "A Wheatfield, with Cypresses · Vincent van Gogh · wiki",
-    "Campo de trigo con cipreses · Vincent van Gogh · wiki",
-    "Trigal verde con ciprés · Vincent van Gogh · wiki",
-    "Wheatfield with Cypresses · Vincent van Gogh · wiki"
+    "Wheat Field with Cypresses · Vincent van Gogh · wpen",
+    "Wheat Field with Cypresses at the Haude Galline near Eygalieres · Vincent van Gogh · wikia"
    ]
   },
   "La Piedad": {
@@ -410,17 +393,17 @@
      12
     ]
    },
-   "firstMs": 285,
-   "ms": 4107,
+   "firstMs": 192,
+   "ms": 4443,
    "top": [
     "Pietà · Annibale Carracci · wiki",
-    "Pietà (the \"Christ of Caprarola\") · Annibale Carracci · wiki",
-    "Pieta (the \"Christ of Caprarola\") · Annibale Carracci · wiki",
-    "Pietà with Sts. Francis and Mary Magdalen · Annibale Carracci · wiki"
+    "Pietà · Annibale Carracci · wiki",
+    "Portable Altarpiece with Pietà and Saints · Annibale Carracci · wiki",
+    "Pietà (the \"Christ of Caprarola\") · Annibale Carracci · wiki"
    ]
   },
   "El caminante sobre el mar de nubes": {
-   "n": 11,
+   "n": 10,
    "exact": 0,
    "artist": {
     "who": "Caspar David Friedrich",
@@ -432,13 +415,13 @@
      12
     ]
    },
-   "firstMs": 342,
-   "ms": 1289,
+   "firstMs": 259,
+   "ms": 1802,
    "top": [
     "El caminante sobre el mar de nubes · Caspar David Friedrich · wiki",
     "Wanderer Above the Sea of Fog · Caspar David Friedrich · wpen",
-    "The Wanderer Above the Sea of Fog · Caspar David Friedrich · wikiart",
-    "El mar de hielo · Caspar David Friedrich · wiki"
+    "Doorway in Meissen · Caspar David Friedrich · wiki",
+    "Spruce thicket in the snow · Caspar David Friedrich · wiki"
    ]
   }
  }
