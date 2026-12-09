@@ -34,9 +34,8 @@ publicada en **https://screenart.pages.dev** (Cloudflare Pages, se despliega sol
 - **Listas precargadas** en `data/<museo>/` (MoMA, NGA, Tate con scripts propios; ~57 museos sin API desde Wikidata con
   `tools/wd-shards.mjs`, lista `WD_SHARDS`). Acción semanal «Colecciones precargadas» (`.github/workflows/colecciones.yml`);
   `data/wd-summary.json` dice qué museo falló. Identificadores de Wikidata encontrados: `WD_QIDS`.
-- **Prueba diaria de fuentes** (`tools/probe.mjs`, acción «Prueba diaria de fuentes»): búsqueda real en cada fuente; resultado en
-  `data/health.json`, que la app muestra en «Probar fuentes». Fue la que destapó fallos reales (consultas de Wikidata que se cortaban,
-  AIC sin imágenes, Wikipedia con `?utm_`): mirarla primero ante «no salen obras de X».
+- **Prueba de fuentes** (`tools/probe.mjs`): búsqueda real en cada fuente. Ya no se ejecuta sola (el usuario quitó la acción diaria de GitHub);
+  se puede lanzar a mano con `node tools/probe.mjs` desde un entorno con acceso a internet. Ante «no salen obras de X», es lo primero que conviene probar.
 - **Estilos** (`STYLES`): fechas, búsqueda, categoría de Commons, movimiento de Wikidata, estilo de WikiArt y lista de artistas
   (`STYLE_MORE` amplía). Con un estilo elegido, una obra entra solo si la fuente ya comprobó el estilo (`sid`: WikiArt o Wikidata P135)
   o si su artista está en la lista del estilo. Los estilos «sueltos» (`loose`: china, coreana, virreinal, persa, mogol) no filtran por artista.
@@ -79,5 +78,5 @@ publicada en **https://screenart.pages.dev** (Cloudflare Pages, se despliega sol
   compara con `sameArtist` (alias y sin partículas). `searchIdentified` (core.js) busca a la vez la ficha, las obras del artista en Wikidata
   (`worksByArtist`: título sin acentos con `accRe` y sinónimos `TITLE_SYN`, p. ej. «El Salvador» = «Salvator Mundi») y por título. Orden:
   obra exacta, del artista con ese título, «Otras obras de …» y solo si no hay nada del artista, las de otros artistas con ese título. Si no sale nada, botón
-  «Buscar … por su nombre». La prueba diaria guarda en `health.json` → `photo` qué opciones salen para 13 obras conocidas.
+  «Buscar … por su nombre». `tools/probe.mjs` comprueba qué opciones salen para 13 obras conocidas.
 - `localStorage` usa el prefijo `galeria-arte-v1:`; en el mando solo se guardan claves concretas (ver `lsSet`).
