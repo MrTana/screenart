@@ -1,87 +1,88 @@
 {
- "at": "2026-12-08 17:13 UTC",
- "ok": 20,
+ "at": "2026-12-09 19:31 UTC",
+ "ok": 19,
  "total": 20,
  "results": {
   "The Met": {
    "ok": true,
-   "n": 27,
-   "sample": "Bouquet of Flowers in a Roemer",
-   "ms": 1673
+   "n": 13,
+   "sample": "Anchorage on a rainy night",
+   "ms": 7501
   },
   "Art Institute of Chicago": {
    "ok": true,
    "n": 24,
    "err": "imagen no comprobable desde GitHub (protección contra robots)",
-   "sample": "Growing City",
-   "ms": 250
+   "sample": "Cloudy Night, a Picture That Can Be Hung Upside Down",
+   "ms": 374
   },
   "Cleveland Museum of Art": {
    "ok": true,
    "n": 24,
-   "sample": "Winter Scene",
-   "ms": 894
+   "sample": "One Hundred Children at Play",
+   "ms": 1201
   },
   "Rijksmuseum": {
    "ok": true,
    "n": 8,
-   "sample": "The Osjessluis near Kalverstraat in Amsterdam",
-   "ms": 3084
+   "sample": "The Entombment",
+   "ms": 3347
   },
   "Victoria and Albert": {
    "ok": true,
    "n": 24,
-   "sample": "Krishna",
-   "ms": 1214
+   "sample": "The Pancake Woman",
+   "ms": 1207
   },
   "SMK": {
-   "ok": true,
+   "ok": false,
    "n": 6,
-   "sample": "Fortuna",
-   "ms": 1407
+   "err": "imagen: tiempo agotado",
+   "sample": "Landskab med to hyrder og en hyrdinde",
+   "ms": 60949
   },
   "Minneapolis": {
    "ok": true,
-   "n": 16,
-   "sample": "Roman Landscape with Cattle and Shepherds",
-   "ms": 555
+   "n": 2,
+   "sample": "Evocation of Love",
+   "ms": 936
   },
   "Smithsonian": {
    "ok": true,
    "n": 24,
-   "sample": "Somnolence",
-   "ms": 1380
+   "sample": "Rain at Dordrecht",
+   "ms": 1234
   },
   "Europeana": {
    "ok": true,
    "n": 24,
-   "sample": "Painting",
-   "ms": 2005
+   "sample": "Gemälde",
+   "ms": 1136
   },
   "Wikidata (museo)": {
    "ok": true,
-   "n": 14,
-   "sample": "Supper at Emmaus",
-   "ms": 5421,
+   "n": 10,
+   "sample": "Portrait of a Young men with a red beret",
+   "ms": 4024,
    "timing": {
     "app": {
-     "ms": 12,
+     "ms": 22,
      "status": 200,
      "n": "844"
     },
     "conPista": {
-     "ms": 14,
-     "status": 429,
-     "n": null
+     "ms": 1547,
+     "status": 200,
+     "n": "844"
     },
     "selApp": {
-     "ms": 60081,
+     "ms": 60437,
      "status": 500,
      "rows": 0,
      "head": "SPARQL-QUERY: queryStr=SELECT ?item ?itemLabel ?creatorLabel ?collLabel ?clsLabel ?image ?inc WHERE { { VALUES ?coll { wd:Q51252 } } UNION { VALUES ?lbl { \"Uffi"
     },
     "selSub": {
-     "ms": 992,
+     "ms": 8610,
      "status": 200,
      "rows": 3
     }
@@ -89,63 +90,63 @@
   },
   "Wikidata (general)": {
    "ok": true,
-   "n": 43,
-   "sample": "Un carro en la carretera nevada en Honfleur",
-   "ms": 5903
+   "n": 54,
+   "sample": "Anchored Chasse-marée",
+   "ms": 1430
   },
   "Commons": {
    "ok": true,
-   "n": 36,
-   "sample": "Confluence de la Seine et de l'Oise",
-   "ms": 2382
+   "n": 33,
+   "sample": "Erinnerung an Coubron",
+   "ms": 1990
   },
   "Google Art Project": {
    "ok": true,
    "n": 40,
-   "sample": "Russian Hill Observatory",
-   "ms": 1193
+   "sample": "The Bottle of Anís del Mono",
+   "ms": 1279
   },
   "Wikipedia": {
    "ok": true,
-   "n": 22,
-   "sample": "Impression, Sunrise",
-   "ms": 744
+   "n": 16,
+   "sample": "List of most expensive paintings",
+   "ms": 658
   },
   "WikiArt": {
    "ok": true,
    "n": 60,
-   "sample": "Dame en toilette de Ville",
-   "ms": 1812
+   "sample": "Jockeys before the Start with Flagpoll",
+   "ms": 2161
   },
   "MoMA (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "Plaque for Boîte mystère",
-   "ms": 535
+   "sample": "Fruit Dish",
+   "ms": 301
   },
   "NGA (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "Rendezvous in the Forest",
-   "ms": 583
+   "sample": "Rouen Cathedral, West Façade, Sunlight",
+   "ms": 708
   },
   "Tate (lista)": {
    "ok": true,
    "n": 40,
-   "sample": "Sisyphus",
-   "ms": 701
+   "sample": "‘Summer, Afternoon - After a Shower’",
+   "ms": 804
   },
   "Louvre (lista precargada)": {
    "ok": true,
    "n": 40,
-   "sample": "Le Départ pour la chasse",
-   "ms": 300
+   "sample": "Etienne François, duc de Choiseul Stainville (1719-1785), mi",
+   "ms": 301
   },
   "Prado (lista precargada)": {
    "ok": true,
    "n": 40,
-   "sample": "El tres de mayo de 1808 en Madrid",
-   "ms": 577
+   "sample": "Alfonso VI",
+   "ms": 255
   }
  },
  "photo": {
@@ -162,8 +163,8 @@
      12
     ]
    },
-   "firstMs": 215,
-   "ms": 2441,
+   "firstMs": 481,
+   "ms": 12998,
    "top": [
     "Virgen de la leche · Luis de Morales · wiki",
     "Ecce Homo · Luis de Morales · wiki",
@@ -184,12 +185,12 @@
      12
     ]
    },
-   "firstMs": 605,
-   "ms": 11445,
+   "firstMs": 868,
+   "ms": 17983,
    "top": [
     "Virgin with the Little Bird · Luis de Morales · wiki",
-    "Madonna and Child · Luis de Morales · wiki",
-    "Madonna and Child · Luis de Morales · wiki",
+    "Virgen de la leche · Luis de Morales · wiki",
+    "Virgin and Child · Luis de Morales · wiki",
     "The Virgin and Child · Luis de Morales · wiki"
    ]
   },
@@ -206,17 +207,17 @@
      12
     ]
    },
-   "firstMs": 242,
-   "ms": 8128,
+   "firstMs": 279,
+   "ms": 11998,
    "top": [
     "La noche estrellada · Vincent van Gogh · wiki",
-    "The Starry Night · Vincent van Gogh · wiki",
     "Noche estrellada sobre el rodano · Vincent van Gogh · wiki",
-    "El café de noche · Vincent van Gogh · wiki"
+    "The Starry Night · Vincent van Gogh · wiki",
+    "Terraza de café por la noche · Vincent van Gogh · wiki"
    ]
   },
   "Cazadores en la nieve": {
-   "n": 17,
+   "n": 16,
    "exact": 0,
    "artist": {
     "who": "Pieter Brueghel el Viejo",
@@ -228,17 +229,17 @@
      12
     ]
    },
-   "firstMs": 505,
-   "ms": 3564,
+   "firstMs": 789,
+   "ms": 14017,
    "top": [
     "Los cazadores en la nieve · Pieter Brueghel el Viejo · wiki",
-    "The Rabbit Hunters · Pieter Brueghel el Viejo · wiki",
     "Adoración de los Magos en la nieve · Pieter Brueghel el Viejo · wiki",
+    "The Rabbit Hunters · Pieter Brueghel el Viejo · wiki",
     "Hunters in the Snow · Pieter Bruegel the Elder · commons"
    ]
   },
   "La escuela de Atenas": {
-   "n": 18,
+   "n": 20,
    "exact": 0,
    "artist": {
     "who": "Rafael Sanzio",
@@ -250,8 +251,8 @@
      12
     ]
    },
-   "firstMs": 284,
-   "ms": 3657,
+   "firstMs": 214,
+   "ms": 17200,
    "top": [
     "School of Athens · Rafael Sanzio · wiki",
     "The School of Athens · Rafael Sanzio · wiki",
@@ -272,7 +273,7 @@
      12
     ]
    },
-   "firstMs": 382,
+   "firstMs": 386,
    "ms": 14009,
    "top": [
     "El jardín de las Delicias · Jerónimo Bosch · wiki",
@@ -294,8 +295,8 @@
      12
     ]
    },
-   "firstMs": 191,
-   "ms": 3298,
+   "firstMs": 263,
+   "ms": 8491,
    "top": [
     "La ronda de noche · Rembrandt · wiki",
     "The Night Watch · Rembrandt · wiki",
@@ -316,17 +317,17 @@
      12
     ]
    },
-   "firstMs": 335,
-   "ms": 3642,
+   "firstMs": 361,
+   "ms": 9513,
    "top": [
     "Venus de Urbino · Tiziano · wiki",
     "Venus with the Organ Player · Tiziano · wiki",
-    "Venus with Cupid · Tiziano · wiki",
-    "Venus with Musician · Tiziano · wiki"
+    "Venus dormida · Giorgione · wiki",
+    "Venus y Adonis · Tiziano · wiki"
    ]
   },
   "La joven de la perla": {
-   "n": 17,
+   "n": 15,
    "exact": 0,
    "artist": {
     "who": "Johannes Vermeer",
@@ -338,13 +339,13 @@
      12
     ]
    },
-   "firstMs": 389,
-   "ms": 1374,
+   "firstMs": 724,
+   "ms": 2671,
    "top": [
     "La joven de la perla · Johannes Vermeer · wiki",
     "La muchacha del collar de perlas · Johannes Vermeer · wiki",
-    "Retrato de una mujer joven · Johannes Vermeer · wiki",
-    "La tasadora de perlas · Johannes Vermeer · wiki"
+    "Mujer joven sentada ante el virginal · Johannes Vermeer · wiki",
+    "Retrato de una mujer joven · Johannes Vermeer · wiki"
    ]
   },
   "Las meninas": {
@@ -360,8 +361,8 @@
      12
     ]
    },
-   "firstMs": 249,
-   "ms": 3838,
+   "firstMs": 242,
+   "ms": 3953,
    "top": [
     "Las Meninas · Diego Velázquez · wiki",
     "Las Meninas (detail) · Diego Velázquez · commons",
@@ -370,40 +371,51 @@
    ]
   },
   "Campo de trigo con cipreses": {
-   "n": 2,
+   "n": 18,
    "exact": 0,
-   "artist": "HTTP 429",
-   "firstMs": 298,
-   "ms": 839,
+   "artist": {
+    "who": "Vincent van Gogh",
+    "qid": "Q5582",
+    "match": 8,
+    "other": 8,
+    "q": [
+     104,
+     12
+    ]
+   },
+   "firstMs": 506,
+   "ms": 9750,
    "top": [
-    "Wheat Field with Cypresses · Vincent van Gogh · wpen",
-    "Wheat Field with Cypresses at the Haude Galline near Eygalieres · Vincent van Gogh · wikia"
+    "Campo de trigo con cipreses · Vincent van Gogh · wiki",
+    "A Wheatfield, with Cypresses · Vincent van Gogh · wiki",
+    "Trigal verde con ciprés · Vincent van Gogh · wiki",
+    "Wheatfield with Cypresses · Vincent van Gogh · wiki"
    ]
   },
   "La Piedad": {
-   "n": 15,
+   "n": 16,
    "exact": 0,
    "artist": {
     "who": "Annibale Carracci",
     "qid": "Q7824",
-    "match": 7,
+    "match": 8,
     "other": 8,
     "q": [
      28,
      12
     ]
    },
-   "firstMs": 192,
-   "ms": 4443,
+   "firstMs": 232,
+   "ms": 16930,
    "top": [
     "Pietà · Annibale Carracci · wiki",
-    "Pietà · Annibale Carracci · wiki",
     "Portable Altarpiece with Pietà and Saints · Annibale Carracci · wiki",
-    "Pietà (the \"Christ of Caprarola\") · Annibale Carracci · wiki"
+    "Pietà (the \"Christ of Caprarola\") · Annibale Carracci · wiki",
+    "Pieta (the \"Christ of Caprarola\") · Annibale Carracci · wiki"
    ]
   },
   "El caminante sobre el mar de nubes": {
-   "n": 10,
+   "n": 11,
    "exact": 0,
    "artist": {
     "who": "Caspar David Friedrich",
@@ -415,13 +427,13 @@
      12
     ]
    },
-   "firstMs": 259,
-   "ms": 1802,
+   "firstMs": 302,
+   "ms": 1988,
    "top": [
     "El caminante sobre el mar de nubes · Caspar David Friedrich · wiki",
     "Wanderer Above the Sea of Fog · Caspar David Friedrich · wpen",
-    "Doorway in Meissen · Caspar David Friedrich · wiki",
-    "Spruce thicket in the snow · Caspar David Friedrich · wiki"
+    "The Wanderer Above the Sea of Fog · Caspar David Friedrich · wikiart",
+    "Doorway in Meissen · Caspar David Friedrich · wiki"
    ]
   }
  }
